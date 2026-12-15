@@ -1,0 +1,9 @@
+body { background: #f4f6fb; }
+.brand-gradient { background: linear-gradient(135deg, #3b5bdb, #5f3dc4); }
+.auth-card { max-width: 440px; margin: 56px auto; }
+.question-card { border-left: 4px solid #3b5bdb; }
+.option-label { cursor: pointer; width: 100%; }
+.form-check:hover { background: #eef2ff; border-radius: .375rem; }
+.timer { position: sticky; top: 0; z-index: 10; }
+.opt-correct { background: #d3f9d8; border-radius: .375rem; }
+.opt-wrong { background: #ffe3e3; border-radius: .375rem; }
